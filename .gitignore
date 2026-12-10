@@ -1,0 +1,5 @@
+.env
+.offset
+brief.log
+bot.log
+__pycache__/
