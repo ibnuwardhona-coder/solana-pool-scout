@@ -4,7 +4,8 @@ A grounded Telegram agent for **Long Tail: a Coingecko API Hackathon on Solana**
 
 It scans brand-new Solana pools via the **Coingecko Onchain API**, screens them against risk rules, and posts a daily brief to Telegram where **every verdict cites the exact Coingecko fields behind it** — no invented numbers.
 
-![demo](screenshots/brief.png)
+![Telegram /scan output](screenshots/telegram_real.jpg)
+![Auto brief](screenshots/telegram_scan2.jpg)
 
 ## What it does
 
